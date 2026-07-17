@@ -1,0 +1,5 @@
+streamlit>=1.28
+pymysql>=1.1
+pandas>=2.0
+plotly>=5.17
+sqlalchemy>=2.0
